@@ -11,3 +11,7 @@ Het bestand is te groot om als pdf toe te voegen, dus ik heb een wetransfer link
 Ik heb mijn design gemaakt in figma. Door op de link hieronder te klikken vind je de ontwerpen.
 
 ### [Figma designs](https://www.figma.com/file/j621pIR0mMAk73p7lvJDz3/campspace-designs?type=design&node-id=0-1&t=ptSxpzq7CfTnQe3d-0)
+
+Hieronder is alvast een afbeelding te zien
+
+<img width="500" alt="Scherm­afbeelding 2023-06-23 om 15 38 03" src="https://github.com/anoukbruinn/campspace-widget/assets/112856687/97d921e4-9230-4122-8db3-7aefc3223c7b">
