@@ -16,7 +16,10 @@ const addCSS = () => {
   styleElement.textContent =
 
 ```
-Dan heb ik mijn css bestand hierin geplakt.
+
+Deze code geeft aan dat de code die er daarna in komt te staan gaat om css code. 
+
+Dus heb ik mijn css code hierin geplakt.
 
 ```js
 document.head.appendChild(styleElement);
@@ -38,7 +41,9 @@ const createWidget = () => {
   const widgetContent =
 
 ```
-Hier heb ik mijn html ingeplakt. 
+Dit geeft aan dat het hier gaat om de code van een section. 
+
+Hier heb ik mijn html van deze section ingeplakt. 
 
 ```js 
 
@@ -52,14 +57,14 @@ createWidget();
 
 ```
 
-En zo is alles toegevoegd in 1 bestand. 
+En zo is alles toegevoegd in 1 bestand. Bij de server.js 
 
 
 ***
 
 ## Eindresultaat
 
-De opdrachtgever wilde dit bestand in 4 zinnen script code hebben zodat andere klanten van hun de widget makkelijk kunnen toevoegen. Ze had ons een voorbeeld gestuurd, deze is hieronder te zien.
+De opdrachtgever wilde dit bestand in 4 zinnen script code hebben, zodat andere klanten van hun de widget makkelijk kunnen toevoegen. Ze had ons een voorbeeld gestuurd, deze is hieronder te zien.
 
 <img width="753" alt="Scherm­afbeelding 2023-06-23 om 11 20 56" src="https://github.com/anoukbruinn/proof-of-concept-campspace/assets/112856687/74e90f5d-7eea-44b4-841e-a3331e20ad81">
 
@@ -71,3 +76,11 @@ Dit is de uiteindelijke code geworden.
       createWidget();
     </script>
 ```
+
+```html
+
+<script src="https://cdn.rawgit.com/anoukbruinn/campspace-widget/main/widget.js"></script>
+    <script>
+```
+
+Deze script code zorgt ervoor dat alle code dat in het widget.js bestand in 1 zin code wordt toegevoegd. 
