@@ -45,3 +45,10 @@ Wij zijn op bezoek geweest bij Campspace, daar hebben wij ons eerste design late
 Uit dit bezoek bleek, dat wij veelste moeilijk dachten. Zij wilde gewoon een simpel design. Een foto, kleine zin, logo en een button om naar hun website te gaan. dit was namelijk het doel van de widget. Zo snel mogelijk naar hun website. 
 
 Vanuit daar heb ik een nieuw design gemaakt. 
+
+## Email Susan.
+
+Nadat wij onze designs hadden gestuurd had Susan hierop geantwoord met een voorbeeld hoe dit zou moeten zijn. 
+
+
+<img width="801" alt="Scherm­afbeelding 2023-08-13 om 19 21 12" src="https://github.com/anoukbruinn/campspace-widget/assets/112856687/4ea43ced-d593-44e9-bf1b-432743955136">
