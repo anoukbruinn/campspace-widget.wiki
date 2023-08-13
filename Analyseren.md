@@ -14,6 +14,10 @@ Het team waarmee ik dit project ga doen bestaat uit:
 
 Wij hebben afgesproken dat ik het contactpersoon ben. Ik heb alle contact met Susan via de email. 
 
+### Vragen voor tijdens de briefing
+
+<img width="682" alt="Scherm­afbeelding 2023-08-13 om 18 34 07" src="https://github.com/anoukbruinn/campspace-widget/assets/112856687/3aa632b3-7da4-4100-91ed-0150c17da04c">
+
 ### Userstorie 
 
 De Userstorie (opdracht) die wij hebben gekregen is: Maak een widget voor boekingen op andere websites.
