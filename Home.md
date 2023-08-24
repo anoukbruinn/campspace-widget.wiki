@@ -1,13 +1,14 @@
 Ik heb het getest op een eigen website van mij. Daar heb ik deze code. 
 
-``js 
+```js 
 
-  <script src="https://cdn.rawgit.com/anoukbruinn/campspace-widget/main/widget.js"></script>
+  <script src="https://cdn.rawgit.com/anoukbruinn/campspace-widget/main/widget.js">
+</script>
     <script>
       createWidget();
     </script>
 
-``
+```
 
 geplakt in het bestand. Dit is de code van het widget in een paar zinnen (waar de klant naar vroeg) 
 
