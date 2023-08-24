@@ -1,6 +1,7 @@
 Ik heb het getest op een eigen website van mij. Daar heb ik deze code. 
 
 ``js 
+
   <script src="https://cdn.rawgit.com/anoukbruinn/campspace-widget/main/widget.js"></script>
     <script>
       createWidget();
